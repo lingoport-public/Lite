@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- see  http://wiki.lingoport.com/index.php5?title=Globalyzer_Lite#The_.globalyzerrc_File -->
+<gzproject>
+  <login>
+    <use-ai-analyze>true</use-ai-analyze>
+    <ai-model>global.anthropic.claude-sonnet-5-5</ai-model>
+    <ai-account-token>$GZTOKEN</ai-account-token>
+    <base-url>https://bedrock-runtime.us-east-1.amazonaws.com</base-url>
+    <api-format>claude</api-format>
+  </login>
+  <extensions>js,java</extensions>
+  <exclusions>**/.settings/**</exclusions>
+  <project-path>C:\Users\johndoe\git\Lite</project-path>
+  <report-path>globalyzer-lite-reports</report-path>
+  <scans>
+    <scan>
+      <scan-items>
+        <item>src/com/lingoport/demo/java/utils</item>
+        <item>src/com/lingoport/demo/java/ExampleMain.java</item>
+      </scan-items>
+    </scan>
+  </scans>
+</gzproject>
